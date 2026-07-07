@@ -1,7 +1,7 @@
 ![](https://heatbadger.now.sh/github/readme/contributte/http/)
 
 <p align=center>
-  <a href="https://github.com/contributte/http/actions"><img src="https://badgen.net/github/checks/contributte/http/master?http=300"></a>
+  <a href="https://github.com/contributte/http/actions"><img src="https://badgen.net/github/checks/contributte/http/master"></a>
   <a href="https://codecov.io/gh/contributte/http"><img src="https://badgen.net/codecov/c/github/contributte/http"></a>
   <a href="https://packagist.org/packages/contributte/http"><img src="https://badgen.net/packagist/dm/contributte/http"></a>
   <a href="https://packagist.org/packages/contributte/http"><img src="https://badgen.net/packagist/v/contributte/http"></a>
@@ -18,7 +18,7 @@
 Website 🚀 <a href="https://contributte.org">contributte.org</a> | Contact 👨🏻‍💻 <a href="https://f3l1x.io">f3l1x.io</a> | Twitter 🐦 <a href="https://twitter.com/contributte">@contributte</a>
 </p>
 
-Extra contrib to nette/http.
+HTTP utilities and Nette integrations for clients, fake SAPI requests, basic authentication, and URL helpers.
 
 ## Versions
 

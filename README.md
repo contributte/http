@@ -353,10 +353,10 @@ use Contributte\Http\Url;
 $url = new Url('https://github.com');
 
 $url->appendPath('foo');
-# https://github.com/foo
+// https://github.com/foo
 
 $url->appendPath('bar');
-# https://github.com/foobar
+// https://github.com/foobar
 ```
 
 ## Development
